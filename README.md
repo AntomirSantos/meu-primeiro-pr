@@ -8,7 +8,7 @@ Este repositório existe para você praticar o fluxo básico de contribuição e
 
 1. Criar uma branch
 2. Fazer uma alteração
-3. Abrir um Pull Requst
+3. Abrir um Pull Request
 4. Revisar e fazer merge
 
 ## Como contribuir
